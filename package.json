@@ -1,0 +1,16 @@
+{
+  "name": "playwrighpomnew",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "playwright test",
+    "test:list": "playwright test --list"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.63.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}
