@@ -1,0 +1,2 @@
+# playwrighPomNew
+palywright typescript practise
